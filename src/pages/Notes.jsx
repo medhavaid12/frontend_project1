@@ -30,7 +30,7 @@ export default function Notes({ user }) {
         userId: user.uid,
         userEmail: user.email
       });
-      const res = await axios.get(`https://backend123-amv6.onrender.com/notes?${params}`, config);
+      const res = await axios.get(`https://backend123-2.onrender.com/notes?${params}`, config);
       setNotes(res.data);
       setError('');
     } catch (err) {
@@ -72,7 +72,7 @@ export default function Notes({ user }) {
       const params = new URLSearchParams({
         userId: user.uid
       });
-      await axios.delete(`https://backend123-amv6.onrender.com/${id}?${params}`);
+      await axios.delete(`https://backend123-2.onrender.com/${id}?${params}`);
       setSuccess('Note deleted successfully');
       setTimeout(() => setSuccess(''), 2000);
       fetchNotes();
